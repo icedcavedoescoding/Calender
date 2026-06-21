@@ -1,0 +1,45 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="450" d:DesignHeight="550"
+        x:Class="Calender.MainWindow"
+        Title="Calender"
+        Width="450"
+        Height="550"
+        Background="#151515">
+
+    <StackPanel>     
+        <Panel Height="120" Width="425" 
+        VerticalAlignment="Top" Margin="15">
+            <Rectangle RadiusX="15" RadiusY="15">
+                <Rectangle.Fill>
+                    <LinearGradientBrush StartPoint="25%, 50%" 
+                    EndPoint="75%, 100%">
+                        <GradientStop Color="#78ddfa" Offset="0.0"></GradientStop>
+                        <GradientStop Color="#aeeafc" Offset="1.1"></GradientStop>
+                    </LinearGradientBrush>    
+                </Rectangle.Fill>    
+            </Rectangle>
+            <TextBlock Text="January 0000" VerticalAlignment="Center" 
+            HorizontalAlignment="Center" FontSize="36" x:Name="yearMonthText"></TextBlock>
+        </Panel>
+            <Grid VerticalAlignment="Bottom" 
+            HorizontalAlignment="Center" 
+            Height="385" Width="425">
+                <Panel>
+                    <Rectangle Width="425" Height="385" RadiusX="15" RadiusY="15">
+                        <Rectangle.Fill>
+                            <LinearGradientBrush StartPoint="55%, 50%" 
+                            EndPoint="75%, 100%">
+                                <GradientStop Color="#1A1A1A" Offset="0.0"></GradientStop>
+                                <GradientStop Color="#202020" Offset="1.1"></GradientStop>
+                            </LinearGradientBrush>    
+                        </Rectangle.Fill>    
+                    </Rectangle>
+                    <TextBlock Text="00" Foreground="White" HorizontalAlignment="Center" 
+                    VerticalAlignment="Center" FontSize="180" x:Name="dayText"></TextBlock>    
+                </Panel>    
+            </Grid>
+        </StackPanel>
+</Window>
